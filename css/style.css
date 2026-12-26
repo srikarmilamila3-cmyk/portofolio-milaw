@@ -1,0 +1,11 @@
+/* Warna utama: ubah di sini untuk mengganti tema */
+:root { --utama: #24337a; --aksen: #f2b134; }
+body { font-family: "Bricolage Grotesque", sans-serif; background: #f7f8fc; }
+.bg-utama { background: var(--utama); }
+.nav-link.active { border-bottom: 3px solid var(--aksen); }
+/* Hero bergaris seperti buku tulis */
+.hero { color: #fff; background: repeating-linear-gradient(var(--utama) 0 39px, #3a4a93 39px 40px); }
+.hero h1 { font-weight: 800; }
+.kotak { background: #fff; border-top: 4px solid var(--aksen); padding: 1rem; }
+.btn-utama { background: var(--utama); color: #fff; }
+.btn-utama:hover, .btn-utama:focus { background: #16225a; color: #fff; }
